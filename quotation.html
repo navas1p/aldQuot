@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dewater Pro Quotation — MITE Solutions FZC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin:0;
+            padding:0;
+            background:#f5f7fb;
+            color:#1f2933;
+        }
+        .wrapper{
+            max-width:900px;
+            margin:30px auto 60px auto;
+            background:#ffffff;
+            padding:40px 40px 60px 40px;
+            box-shadow:0 8px 25px rgba(15,23,42,0.12);
+            border-radius:8px;
+        }
+        .header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            border-bottom:3px solid #0b6fb8;
+            padding-bottom:20px;
+            margin-bottom:25px;
+        }
+        .header-left{
+            display:flex;
+            align-items:center;
+            gap:15px;
+        }
+        .header-left img{
+            height:60px;
+        }
+        .company-name{
+            font-size:22px;
+            font-weight:bold;
+            color:#0b4f8c;
+        }
+        .proposal-title{
+            font-size:22px;
+            font-weight:bold;
+            color:#111827;
+            text-align:right;
+        }
+        h1,h2,h3{
+            color:#0b4f8c;
+            margin-top:25px;
+        }
+        h1{
+            font-size:24px;
+        }
+        h2{
+            font-size:20px;
+        }
+        h3{
+            font-size:17px;
+        }
+        p{
+            line-height:1.6;
+            margin:8px 0;
+        }
+        ul{
+            margin:6px 0 12px 20px;
+        }
+        .two-col{
+            display:flex;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+        .two-col > div{
+            flex:1 1 260px;
+        }
+        .info-table{
+            width:100%;
+            border-collapse:collapse;
+            margin:10px 0 20px 0;
+        }
+        .info-table th,
+        .info-table td{
+            padding:8px 10px;
+            border:1px solid #d1d5db;
+            font-size:14px;
+        }
+        .info-table th{
+            background:#0b6fb8;
+            color:#ffffff;
+            text-align:left;
+        }
+        .highlight-box{
+            background:#eef5ff;
+            border-left:4px solid #0b6fb8;
+            padding:12px 16px;
+            margin:18px 0;
+            border-radius:4px;
+            font-size:14px;
+        }
+        .price-box{
+            background:#041727;
+            color:#f9fafb;
+            padding:18px 20px;
+            border-radius:6px;
+            margin:20px 0;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+        .price-box strong{
+            font-size:20px;
+        }
+        .tag{
+            display:inline-block;
+            padding:4px 10px;
+            border-radius:999px;
+            background:#10b981;
+            color:#022c22;
+            font-size:12px;
+            font-weight:bold;
+        }
+        .timeline-list li{
+            margin-bottom:4px;
+        }
+        .signature-block{
+            margin-top:35px;
+        }
+        .signature-block div{
+            margin-top:30px;
+        }
+        .signature-line{
+            border-top:1px solid #9ca3af;
+            width:260px;
+            margin-top:40px;
+        }
+        .download-container{
+            text-align:center;
+            margin:25px auto;
+        }
+        .download-btn{
+            background:#0b6fb8;
+            color:#ffffff;
+            border:none;
+            padding:12px 28px;
+            border-radius:999px;
+            font-size:15px;
+            cursor:pointer;
+            font-weight:bold;
+            box-shadow:0 4px 12px rgba(15,23,42,0.25);
+        }
+        .download-btn:hover{
+            background:#094a86;
+        }
+
+        @media print {
+            body{
+                background:#ffffff;
+            }
+            .download-container{
+                display:none;
+            }
+            .wrapper{
+                box-shadow:none;
+                margin:0;
+                border-radius:0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="header-left">
+            <img src="logo-mite.png" alt="MITE Solutions FZC Logo">
+            <div class="company-name">
+                MITE Solutions FZC
+            </div>
+        </div>
+        <div class="proposal-title">
+            Dewater Pro Quotation
+        </div>
+    </div>
+
+    <!-- CLIENT INFO -->
+    <div class="two-col">
+        <div>
+            <h3>Submitted To</h3>
+            <p><strong>Advanced Land Drying</strong><br>
+                Abu Dhabi, UAE</p>
+        </div>
+        <div>
+            <h3>Submitted By</h3>
+            <p><strong>Saeed Mirsah P.</strong><br>
+               Business Developer<br>
+               MITE Solutions FZC<br>
+               Mobile: <a href="tel:+971504701458">+971-50-470-1458</a><br>
+               Email: <a href="mailto:saeed@mitetechnology.com">saeed@mitetechnology.com</a><br>
+               Web: <a href="https://www.mitesolutions.com">www.mitesolutions.com</a></p>
+        </div>
+    </div>
+
+    <h1>Dewater Pro Implementation<br>Web + Foreman Mobile Application</h1>
+
+    <p>Dewater Pro is a Python (Django) based business management platform tailored for dewatering operations.
+        This quotation covers the full web solution plus the foreman mobile application, with all modules
+        except the Accounts module as requested. Hosting/server costs will be paid directly by the client.</p>
+
+    <!-- SOLUTION OVERVIEW -->
+    <h2>1. Solution Overview</h2>
+    <ul>
+        <li>Centralized web console for sales, projects, assets, maintenance, inventory, timesheets, and reporting.</li>
+        <li>Foreman mobile app for field execution: site visits, QR asset tracking, expenses, timesheets, and HSE checklists.</li>
+        <li>Real-time data sync, approvals, and audit trails to reduce operational leakage and improve visibility.</li>
+    </ul>
+
+    <!-- SCOPE -->
+    <h2>2. Scope of Work (Accounts module excluded)</h2>
+    <ul>
+        <li><strong>CRM & Sales Pipeline</strong> — enquiries, site visits, quotations, contracts.</li>
+        <li><strong>Project / Job Management</strong> — milestones, tasks, budget vs actuals.</li>
+        <li><strong>Mobilization & Demobilization</strong> — equipment allocation, manpower assignment, checklists.</li>
+        <li><strong>Equipment & Asset Tracking</strong> — QR-based movement, utilization, status history.</li>
+        <li><strong>Maintenance & Service Logs</strong> — preventive schedules, repairs, parts usage.</li>
+        <li><strong>Rental & Repair Income Management</strong> — Equipment rental and repair for customers.</li>
+        <li><strong>Procurement & Inventory</strong> — RFQs/POs, stock levels, issuance/returns.</li>
+        <li><strong>Timesheets</strong> — Project-linked timesheets, approvals.</li>
+        <li><strong>Reports & Dashboards</strong> — utilization, margins, maintenance backlog, task SLAs.</li>
+        <li><strong>Foreman Mobile App</strong> — inspections with photos/GPS, asset scans, expenses with invoices, timesheets, safety checklists.</li>
+        <li><strong>Exclusion:</strong> Accounts module is not included in this scope.</li>
+    </ul>
+
+    <!-- MOBILE HIGHLIGHTS -->
+    <h2>3. Foreman Mobile App Highlights</h2>
+    <ul>
+        <li>Site inspection & documentation with photos and GPS tagging.</li>
+        <li>Asset scanning to update movement and status instantly.</li>
+        <li>Expense logging with invoice photos for approval workflows.</li>
+        <li>Timesheet clock-in/out tied to project and location.</li>
+        <li>HSE safety checklists and incident reporting with evidence.</li>
+        <li>Offline-friendly design with sync on connectivity.</li>
+    </ul>
+
+    <!-- TECHNOLOGY -->
+    <h2>4. Technology Stack</h2>
+    <table class="info-table">
+        <tr>
+            <th>Layer</th>
+            <th>Technology</th>
+        </tr>
+        <tr>
+            <td>Back-End</td>
+            <td>Python Django Framework</td>
+        </tr>
+        <tr>
+            <td>Front-End</td>
+            <td>HTML5, CSS3, JavaScript</td>
+        </tr>
+        <tr>
+            <td>Database</td>
+            <td>PostgreSQL / MySQL (to be finalized)</td>
+        </tr>
+        <tr>
+            <td>Mobile</td>
+            <td>Hybrid/JS-based app targeting Android & iOS</td>
+        </tr>
+        <tr>
+            <td>Hosting</td>
+            <td>Provided/paid by client (server & cloud costs)</td>
+        </tr>
+        <tr>
+            <td>Security</td>
+            <td>Role-based access control, SSL on hosting, audit logs</td>
+        </tr>
+    </table>
+
+    <!-- TIMELINE -->
+    <h2>5. Project Timeline</h2>
+    <p>Estimated delivery: <strong>4 months</strong> from approval and content kickoff.</p>
+    <ul class="timeline-list">
+        <li><strong>Month 1:</strong> Requirements confirmation, solution mapping, UX outline.</li>
+        <li><strong>Month 2:</strong> Web app build (CRM, projects, mobilization/demobilization, assets, inventory).</li>
+        <li><strong>Month 3:</strong> Foreman mobile app build (inspections, QR tracking, expenses, timesheets, HSE).</li>
+        <li><strong>Month 4:</strong> Integrations, reports/dashboards, UAT rounds, training, refinements, go-live support.</li>
+    </ul>
+
+    <!-- COMMERCIALS -->
+    <h2>6. Commercials</h2>
+    <div class="price-box">
+        <div>
+            <div>Professional Fees for Dewater Pro (Web + Foreman Mobile)</div>
+            <strong>AED 53,000.00</strong>
+        </div>
+        <div>
+            <span class="tag">One-time development cost</span>
+        </div>
+    </div>
+
+    <h3>6.1 Inclusions</h3>
+    <ul>
+        <li>Design and development of all modules listed in the scope (Accounts excluded).</li>
+        <li>Deployment support on client-provided server/hosting.</li>
+        <li>Basic security hardening (RBAC, SSL enablement on provided host).</li>
+        <li>UAT assistance and one round of refinements aligned to agreed scope.</li>
+        <li>Knowledge transfer / admin training session.</li>
+    </ul>
+
+    <h3>6.2 Exclusions / Client Responsibilities</h3>
+    <ul>
+        <li>Server/hosting, domains, SSL certificates, and cloud costs (client-paid).</li>
+        <li>Third-party service fees, app store listing fees, and transaction charges if any.</li>
+        <li>Accounts/finance module (explicitly excluded from this quotation).</li>
+        <li>Major change requests beyond agreed scope (to be estimated separately).</li>
+        <li>AMC/ongoing support at 20% per year (mandatory, see AMC section).</li>
+    </ul>
+
+    <h3>6.3 Payment Terms</h3>
+    <ul>
+        <li><strong>50% Advance</strong> — Project kickoff and design initiation.</li>
+        <li><strong>25% on Go-Live</strong> — Upon site launch to production.</li>
+        <li><strong>25% Hypercare Support</strong> — After completion of post-launch hypercare period.</li>
+    </ul>
+
+    <div class="highlight-box">
+        <strong>Note:</strong> Any major change in scope or additional modules requested after approval can be estimated and billed separately upon mutual agreement.
+    </div>
+
+    <!-- BENEFITS -->
+    <h2>7. Annual Maintenance (AMC)</h2>
+    <p>An Annual Maintenance Contract at <strong>20% of the project value per year</strong> is required, covering updates, security fixes,
+        small content changes, and technical support. The detailed scope and renewal terms will be finalized after the portal has gone live.</p>
+
+    <!-- BENEFITS -->
+    <h2>8. Business Benefits</h2>
+    <ul>
+        <li>Faster project mobilization/demobilization with clear allocation and checklists.</li>
+        <li>Real-time control of pumps, generators, hoses, and spares with QR tracking.</li>
+        <li>Lower operational leakage through approvals on expenses, inventory, and timesheets.</li>
+        <li>Executive visibility via dashboards on utilization, margins, and maintenance backlog.</li>
+        <li>Empowered field teams with offline-friendly mobile workflows.</li>
+        <li>Improved compliance and safety with digital HSE checklists and evidence capture.</li>
+    </ul>
+
+    <!-- CONCLUSION -->
+    <h2>9. Conclusion</h2>
+    <p>MITE Solutions FZC appreciates the opportunity to implement <strong>Dewater Pro</strong> for your dewatering operations.
+        We are confident this solution will streamline field execution, strengthen controls, and provide clear visibility across projects.</p>
+
+    <p>We look forward to your approval to proceed.</p>
+
+    <!-- SIGNATURES -->
+    <div class="signature-block two-col">
+        <div>
+            <div class="signature-line"></div>
+            <p><strong>For MITE Solutions FZC</strong></p>
+        </div>
+        <div>
+            <div class="signature-line"></div>
+            <p><strong>For Client</strong></p>
+        </div>
+    </div>
+
+</div>
+
+<!-- DOWNLOAD BUTTON (Generate PDF) -->
+<div class="download-container">
+    <button class="download-btn" id="btn-generate-pdf" type="button">Download Quotation (PDF)</button>
+</div>
+
+<!-- html2pdf for client-side PDF generation -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusQvNvZququh6r2dD8VZJ3CYfQ2dA3r3u1bQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+    (function () {
+        const btn = document.getElementById('btn-generate-pdf');
+        const element = document.querySelector('.wrapper');
+        if (!btn || !element) return;
+
+        function fallbackToPrint() {
+            window.print();
+        }
+
+        function generatePdf() {
+            if (typeof html2pdf === 'undefined') {
+                fallbackToPrint();
+                return;
+            }
+            const opt = {
+                margin: [0.5, 0.5, 0.5, 0.5],
+                filename: 'Dewater-Flow-Quotation.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, useCORS: true, logging: false },
+                jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+            };
+            html2pdf().set(opt).from(element).save().catch(function (err) {
+                console.error('PDF generation failed, falling back to print:', err);
+                setTimeout(fallbackToPrint, 150);
+            });
+        }
+
+        btn.addEventListener('click', generatePdf);
+
+        // Auto-generate PDF when opened with ?download=1 (used by index.html CTA)
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('download') === '1') {
+            setTimeout(generatePdf, 300);
+        }
+    })();
+</script>
+
+</body>
+</html>
